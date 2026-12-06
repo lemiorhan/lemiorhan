@@ -10,7 +10,7 @@ I'm Lemi Orhan Ergin, a software crafter in Istanbul. I have been writing code s
 
 ## Craftgate
 
-An online business integrates with Craftgate once and reaches its banks, payment providers and alternative payment methods through it. I co-founded it with Hakan Erdoğan, Sabri Onur Tüzün and Murathan Özcan. It grew inside Craftbase, the fintech software services company we founded in 2018, was introduced publicly in January 2021, and started operating in Spain, its first market abroad, in November 2024. In 2025 it ranked 9th on Deloitte Technology Fast 50 Türkiye.
+An online business integrates with Craftgate once and reaches its banks, payment providers and alternative payment methods through it. We co-founded it with Hakan Erdoğan, Sabri Onur Tüzün and Murathan Özcan. It grew inside Craftbase, the fintech software services company we founded in 2018, was introduced publicly in January 2021, and started operating in Spain, its first market abroad, in November 2024. In 2025 it ranked 9th on Deloitte Technology Fast 50 Türkiye.
 
 How we build it is written down in [Craftgate's team culture](https://craftgate.io/en/blog/craftgate-team-culture): no seniority levels in job titles, no framework by the book, hexagonal architecture, and tests until we feel safe putting a change live.
 
